@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Stylized Yakshagana Kirita (Crown) in Gold -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M54,25L35,45L35,65L54,85L73,65L73,45Z" />
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M54,15L25,45L25,55L54,35L83,55L83,45Z" />
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M54,35C45,35 38,42 38,51C38,60 45,67 54,67C63,67 70,60 70,51C70,42 63,35 54,35ZM54,60C49,60 45,56 45,51C45,46 49,42 54,42C59,42 63,46 63,51C63,56 59,60 54,60Z" />
+    <!-- Decorative dots -->
+    <path
+        android:fillColor="#B71C1C"
+        android:pathData="M54,48m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+</vector>
